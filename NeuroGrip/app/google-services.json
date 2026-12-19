@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "777375928743",
+    "firebase_url": "https://neurogrip-8a90a-default-rtdb.firebaseio.com",
+    "project_id": "neurogrip-8a90a",
+    "storage_bucket": "neurogrip-8a90a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777375928743:android:b4f5b763bfb03328c0e682",
+        "android_client_info": {
+          "package_name": "com.example.neurogrip"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "777375928743-8vf2dpa89382i1v62ebt7c8bhccbqfgo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqDWXz4VmOPYL0hwKoYo-BcGEASxx280c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "777375928743-8vf2dpa89382i1v62ebt7c8bhccbqfgo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
